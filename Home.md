@@ -8,5 +8,5 @@ Welcome to the full_stack_project wiki!
 | column          |   |   |   |   |
 |-----------------|---|---|---|---|
 | username        |   |   |   |   |
-| session_token   |   |   |   |   |
+| `session_token` |   |   |   |   |
 | password_digest |   |   |   |   |
