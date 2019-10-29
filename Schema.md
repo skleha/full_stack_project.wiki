@@ -23,13 +23,13 @@
 | `title`       | string      | default: "Title"             |
 | `body`        | text        | default: "Empty Note"        |
 | `author_id`   | integer     | not null, index, foreign key |
+| `pinned`      | boolean     | not null, default: false     |
 | `created_at`  | datetime    | not null                     |
 | `updated_at`  | datetime    | not null                     |
 | `color`       | string      | not null, default: black     |
 | `img_url`     | string      |                              |
 | `reminder`    | datetime    |                              |
 | `archived`    | boolean     | not null, default: false     |
-| `pinned`      | boolean     | not null, default: false     |
 
 * `author_id` references `users`.
 * index on `author_id`.
