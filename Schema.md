@@ -26,6 +26,7 @@
 | `created_at`  | datetime    | not null                     |
 | `updated_at`  | datetime    | not null                     |
 | `color`       | string      | not null, default: black     |
+| `img_url`     | string      |                              |
 | `reminder`    | datetime    |                              |
 | `archived`    | boolean     | not null, default: false     |
 | `pinned`      | boolean     | not null, default: false     |
