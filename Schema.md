@@ -49,7 +49,7 @@
 * index on `[:label, :post_id], unique: true`.  A post cannot have the same label more than once.
 
 
-## Shares
+## Collaborations
 | `column name`     | data type | details               |
 |-------------------|-----------|-----------------------|
 | `id`              | integer   | not null, primary key |
