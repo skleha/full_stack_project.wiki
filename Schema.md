@@ -56,6 +56,6 @@
 | `post_id`         | integer   | not null, foreign key |
 | `collaborator_id` | integer   | not null, foreign key |
 
-* `post_id` references `posts`
-* `collaborator_id` references `users`
-* index on `[:post_id, :collaborator_id], unique: true`.  A post cannot be shared with a collaborator more than once.
+* `post_id` references `posts`.
+* `collaborator_id` references `users`.
+* index on `[:post_id, :collaborator_id], unique: true`.  A post cannot be shared with the same collaborator more than once.
