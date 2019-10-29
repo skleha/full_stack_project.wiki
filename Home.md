@@ -2,7 +2,7 @@
 
 # Keeper Design Documents
 
-* MVP List
+* [MVP List](https://github.com/thejenkdog/full_stack_project/wiki/MVP-List)
 * [Schema](https://github.com/thejenkdog/full_stack_project/wiki/Schema)
 * [Sample State](https://github.com/thejenkdog/full_stack_project/wiki/Sample-State)
 * Frontend routes and components
