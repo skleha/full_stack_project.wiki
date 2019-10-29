@@ -1,1 +1,0 @@
-this is a description of the full stack project
