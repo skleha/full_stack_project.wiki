@@ -23,6 +23,8 @@
 | `title`       | string      | default: "Title"             |
 | `body`        | text        | default: "Empty Note"        |
 | `author_id`   | integer     | not null, index, foreign key |
+| `created_at`  | datetime    |                              |
+| `updated_at`  | datetime    |                              |
 | `color`       | string      | not null, default: black     |
 | `reminder`    | datetime    |                              |
 | `archived`    | boolean     | not null, default: false     |
