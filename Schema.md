@@ -45,8 +45,8 @@
 
 * `user_id` references `users`.
 * `post_id` references `posts`.
-* index on `[:label, :user_id], unique: true`.  A user cannot have the same label more than once.
-* index on `[:label, :post_id], unique: true`.  A post cannot have the same label more than once.
+* index on `[:label, :user_id], unique: true`. A user cannot have the same label more than once.
+* index on `[:label, :post_id], unique: true`. A post cannot have the same label more than once.
 
 
 ## Collaborations
