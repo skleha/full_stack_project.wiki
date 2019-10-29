@@ -10,3 +10,5 @@ Welcome to the full_stack_project wiki!
 | username        |   |   |   |   |
 | `session_token` |   |   |   |   |
 | password_digest |   |   |   |   |
+
+[Link to description page](https://github.com/thejenkdog/full_stack_project/wiki/Description)
