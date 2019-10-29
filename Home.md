@@ -1,14 +1,12 @@
-Welcome to the full_stack_project wiki!
+*Welcome to the Keeper wiki!*
 
-# Hi there!
-## Hi there!
-### Hi there!
-#### Hi there!
+# Keeper Design Documents
 
-| column          |   |   |   |   |
-|-----------------|---|---|---|---|
-| username        |   |   |   |   |
-| `session_token` |   |   |   |   |
-| password_digest |   |   |   |   |
+* MVP List
+* [Schema](https://github.com/thejenkdog/full_stack_project/wiki/Description)
+* Sample State
+* Frontend routes and components
+* Backend routes
 
-[Link to description page](https://github.com/thejenkdog/full_stack_project/wiki/Description)
+
+
