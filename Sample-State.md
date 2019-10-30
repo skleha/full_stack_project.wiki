@@ -30,20 +30,19 @@
          }
       },
 
-      allUserLabels: {
-         4: ["groceries", "packing", "trip ideas", ...],
-         5: ["gifts for wife", "cat jokes", "stereo directions", ...]
-
       noteLabels: {
          1: {
             id: 1,
             label: "groceries", 
-            post_id: 1,
+            userId: 4
+            postId: 1,
+
             },
          2: {
             id: 2,
             label: "packing",
-            post_id: 1,
+            userId: 4
+            postId: 2,
          }
       },
 
