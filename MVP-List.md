@@ -1,6 +1,7 @@
 *Keeper, a Google Keep clone, is a productivity tool that allows users to create, view and edit notes.  Additionally, users may categorize notes via "labels", "pin" notes to the top of a viewing field, and search all note title/bodies for content.*
 
 1. Account creation, account login, demo account.
+  
 2. Create, edit, view and delete a note 
 3. Apply labels to notes
      * Notes may have zero, one or many labels
