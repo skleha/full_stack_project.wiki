@@ -65,7 +65,7 @@
 | `note_id`         | integer   | not null, foreign key |
 | `collaborator_id` | integer   | not null, foreign key |
 
-* `note_id` references `posts`.
+* `note_id` references `notes`.
 * `collaborator_id` references `users`.
 * index on `[:note_id, :collaborator_id], unique: true`.  A note cannot be shared with the same collaborator more than once.
 * a `collaboration` belongs to a `note`.
