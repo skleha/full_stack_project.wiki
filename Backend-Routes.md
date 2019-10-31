@@ -19,8 +19,9 @@
 
 ### `labels`
   * `GET /api/labels` returns all labels filtered by `current_user`
-  * `POST /api/labels/:chirp_id` - like a chirp
-  * `DELETE /api/labels/:chirp_id` - unlike a chirp
+  * `POST /api/labels` create a label
+  * `PATCH /api/labels/:id` update a label
+  * `DELETE /api/labels/:id` - delete a label
 
 ### `collaborations`
   * `POST /api/collaborations/:note_id`  creates a collaboration on a single note
