@@ -6,4 +6,4 @@
 * [Schema](https://github.com/thejenkdog/full_stack_project/wiki/Schema)
 * [Sample State](https://github.com/thejenkdog/full_stack_project/wiki/Sample-State)
 * Frontend routes and components
-* Backend routes
+* [Backend routes](https://github.com/thejenkdog/full_stack_project/wiki/Backend-Routes)
