@@ -7,5 +7,5 @@ These documents are meant to outline a project to clone a webapp, Google's Keep.
 * [MVP List](https://github.com/thejenkdog/full_stack_project/wiki/MVP-List)
 * [Schema](https://github.com/thejenkdog/full_stack_project/wiki/Schema)
 * [Sample State](https://github.com/thejenkdog/full_stack_project/wiki/Sample-State)
-* Frontend routes and components
+* [Frontend routes and components](https://github.com/thejenkdog/full_stack_project/wiki/Frontend-Routes-and-Components)
 * [Backend routes](https://github.com/thejenkdog/full_stack_project/wiki/Backend-Routes)
