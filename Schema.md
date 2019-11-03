@@ -1,4 +1,4 @@
-## `Users`
+## `users`
 
 | `column name`     | `data type` | `details`                 |
 |-------------------|-------------|---------------------------|
@@ -17,7 +17,7 @@
 * a `user` has many `collaborations`.
 * a `user` has many `collaboration_notes` through `collaborations`.
 
-## `Notes`
+## `notes`
 
 | `column name` | `data type` | `details`                    |
 |---------------|-------------|------------------------------|
@@ -40,7 +40,7 @@
 * a `note` has many `collaborations`.
 * a `note` has many `collaborators` through `collaborations`.
 
-## Labels
+## `labels`
 
 | `column name` | data type | details               |
 |---------------|-----------|-----------------------|
@@ -57,7 +57,7 @@
 * a `label` belongs to a `note`.
 
 
-## Collaborations
+## `collaborations`
 | `column name`     | data type | details               |
 |-------------------|-----------|-----------------------|
 | `id`              | integer   | not null, primary key |
