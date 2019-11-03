@@ -4,7 +4,6 @@
 ## API Endpoints
 ### `users`
   * `POST /api/users` new user sign up
-  * `GET /api/users` not sure I need this
 
 ### `session`
   * `POST /api/session` user log in / new session
