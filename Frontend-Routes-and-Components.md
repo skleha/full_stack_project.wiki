@@ -2,11 +2,11 @@
 
   * `Root`
     * `App`
-      * `NavBar`
+      * `Header`
       * (main content goes here)
       * `Footer`
 
-The following routes, defined in App, will render components between NavBar and Footer.  A labels index will appear on the left side of the screen while a notes index will appear on the right side of the screen.  The NavBar contains a search bar.
+The following routes, defined in App, will render components between Header and Footer.  A labels index will appear on the left side of the screen while a notes index will appear on the right side of the screen.  The Header contains a search bar.
 
   * `/`
     * Splash
