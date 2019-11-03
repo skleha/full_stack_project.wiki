@@ -6,3 +6,26 @@
       * (main content goes here)
       * `Footer`
 
+The following routes, defined in App, will render components between NavBar and Footer.
+
+  * /
+    * Splash
+
+  * /login
+    * SessionForm
+
+  * /signup
+    * SessionForm
+
+  * /notes
+    * NoteIndex
+      * NoteIndexItem
+
+  * /notes/new
+    * NoteForm
+
+  * /notes/:noteId
+    * NoteShow
+
+  * /notes/:noteId/edit
+    * NoteForm
