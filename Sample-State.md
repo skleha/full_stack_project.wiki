@@ -30,7 +30,7 @@
          }
       },
 
-      noteLabels: {
+      labels: {
          1: {
             id: 1,
             label: "groceries", 
