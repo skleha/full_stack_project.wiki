@@ -34,3 +34,8 @@ The following routes, defined in App, will render components between NavBar and 
     * labelIndex
       * labelIndexItem
 
+  * /labels/new
+    * LabelForm
+
+  * /notes/:labelId/edit
+    * LabelForm
