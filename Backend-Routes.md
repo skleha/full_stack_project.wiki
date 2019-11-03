@@ -23,5 +23,5 @@
   * `DELETE /api/labels/:label_id` - destroy a label
 
 ### `collaborations`
-  * `POST /api/collaborations/:note_id`  create a collaboration on a note with a user_id
+  * `POST /api/collaborations/:note_id`  create a collaboration on a note (and a user_id)
   * `DELETE /api/collaborations/:note_id`  delete an existing collaboration on a note
