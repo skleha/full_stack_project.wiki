@@ -13,7 +13,7 @@
   * `GET /api/notes` returns all notes, authored and collaborated notes, filtered by `current_user`
   * `GET /api/notes/:noteId` return a single note
   * `POST /api/notes` creates a note
-  * `PATCH /api/notes/:noteId` edits a note
+  * `PATCH /api/notes/:noteId` updates a note
   * `DELETE /api/notes/:noteId` destroys a note
 
 ### `labels`
