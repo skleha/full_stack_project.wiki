@@ -58,7 +58,7 @@
 
 
 ## `collaborations`
-| `column name`     | data type | details               |
+|  column name      | data type | details               |
 |-------------------|-----------|-----------------------|
 | `id`              | integer   | not null, primary key |
 | `note_id`         | integer   | not null, foreign key |
