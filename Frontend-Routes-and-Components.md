@@ -15,7 +15,7 @@ The following routes, defined in App, will render components between NavBar and 
     * SessionForm
 
   * /signup
-    * SessionForm
+    * SignupForm
 
   * /notes
     * NoteIndex
@@ -29,3 +29,8 @@ The following routes, defined in App, will render components between NavBar and 
 
   * /notes/:noteId/edit
     * NoteForm
+
+  * /labels
+    * labelIndex
+      * labelIndexItem
+
