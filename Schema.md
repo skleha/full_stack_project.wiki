@@ -17,7 +17,7 @@
 * a `user` has many `collaborations`.
 * a `user` has many `collaboration_notes` through `collaborations`.
 
-## Notes
+## `Notes`
 
 | `column name` | `data type` | `details`                    |
 |---------------|-------------|------------------------------|
