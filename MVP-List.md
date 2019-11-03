@@ -19,6 +19,6 @@
 4. "Pin" notes to top of note field
      * When note is "pinned", it appears at top of note field in separate section
 5. Search notes via a search bar
-     * Top of viewing field, a search bar allows users to search on the content of title/body of all notes
+     * Located at the top of note viewing field, a search bar allows users to search on the content of title/body of all notes
 6. A production README
 7. Hosting on Heroku
