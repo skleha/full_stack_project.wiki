@@ -38,6 +38,6 @@ ___________________
   * /labels/new
     * LabelForm
 
-  * /notes/:labelId/edit
+  * /labels/:labelId/edit
     * LabelForm
 ___________________
