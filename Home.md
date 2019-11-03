@@ -1,4 +1,5 @@
-*Welcome to the Keeper wiki!  These documents are meant to outline a project to clone a webapp, Google's Keep.*
+*Welcome to the Keeper wiki!
+These documents are meant to outline a project to clone a webapp, Google's Keep.*
 
 # Keeper Design Documents
 
