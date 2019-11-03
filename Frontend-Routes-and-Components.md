@@ -10,6 +10,7 @@ The following routes, defined in App, will render components between NavBar and 
 
   * /
     * Splash
+___________________
 
   * /login
     * SessionForm
