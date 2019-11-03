@@ -1,6 +1,6 @@
 ## `users`
 
-| `column name`     | `data type` | `details`                 |
+| column name       |  data type  |  details                  |
 |-------------------|-------------|---------------------------|
 | `id`              | integer     | not null, primary key     |
 | `username`        | string      | not null, indexed, unique |
@@ -19,7 +19,7 @@
 
 ## `notes`
 
-| `column name` | `data type` | `details`                    |
+|  column name  |  data type  |  details                     |
 |---------------|-------------|------------------------------|
 | `id`          | integer     | not null, primary key        |
 | `title`       | string      | default: "Title"             |
@@ -42,7 +42,7 @@
 
 ## `labels`
 
-| `column name` | data type | details               |
+|  column name  | data type | details               |
 |---------------|-----------|-----------------------|
 | `id`          | integer   | not null, primary key |
 | `label`       | string    | not null              |
