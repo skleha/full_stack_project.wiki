@@ -8,36 +8,36 @@
 
 The following routes, defined in App, will render components between NavBar and Footer.
 
-  * /
+  * `/`
     * Splash
 ___________________
 
-  * /login
+  * `/login`
     * SessionForm
 
-  * /signup
+  * `/signup`
     * SignupForm
 ___________________
-  * /notes
+  * `/notes`
     * NoteIndex
       * NoteIndexItem
 
-  * /notes/new
-    * NoteForm
+  * `/notes/new`
+    * `NoteForm`
 
-  * /notes/:noteId
+  * `/notes/:noteId`
     * NoteShow
 
-  * /notes/:noteId/edit
+  * `/notes/:noteId/edit`
     * NoteForm
 ___________________
-  * /labels
+  * `/labels`
     * labelIndex
       * labelIndexItem
 
-  * /labels/new
+  * `/labels/new`
     * LabelForm
 
-  * /labels/:labelId/edit
+  * `/labels/:labelId/edit`
     * LabelForm
 ___________________
