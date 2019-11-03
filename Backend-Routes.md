@@ -11,16 +11,16 @@
 
 ### `notes`
   * `GET /api/notes` returns all notes, authored and collaborated notes, filtered by `current_user`
-  * `GET /api/notes/:id` return a single note
+  * `GET /api/notes/:noteId` return a single note
   * `POST /api/notes` creates a note
-  * `PATCH /api/notes/:id` edits a note
-  * `DELETE /api/notes/:id` destroys a note
+  * `PATCH /api/notes/:noteId` edits a note
+  * `DELETE /api/notes/:noteId` destroys a note
 
 ### `labels`
   * `GET /api/labels` returns all labels filtered by `current_user`
   * `POST /api/labels` create a label
-  * `PATCH /api/labels/:id` update a label
-  * `DELETE /api/labels/:id` - delete a label
+  * `PATCH /api/labels/:labelId` update a label
+  * `DELETE /api/labels/:labelId` - delete a label
 
 ### `collaborations`
   * `POST /api/collaborations/:note_id`  creates a collaboration on a single note
