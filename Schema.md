@@ -22,16 +22,16 @@
 |  column name  |  data type  |  details                     |
 |---------------|-------------|------------------------------|
 | `id`          | integer     | not null, primary key        |
-| `title`       | string      | default: "Title"             |
-| `body`        | text        | default: "Empty Note"        |
-| `author_id`   | integer     | not null, index, foreign key |
+| `title`       | string      |                              |
+| `body`        | text        |                              |
+| `author_id`   | integer     | not null, foreign key        |
 | `pinned`      | boolean     | not null, default: false     |
 | `created_at`  | datetime    | not null                     |
 | `updated_at`  | datetime    | not null                     |
-| `color`       | string      | not null, default: black     |
+| `color`       | string      |                              |
 | `img_url`     | string      |                              |
 | `reminder`    | datetime    |                              |
-| `archived`    | boolean     | not null, default: false     |
+| `archived`    | boolean     |                              |
 
 * `author_id` references `users`.
 * index on `author_id`.
