@@ -51,8 +51,8 @@
 
 * `user_id` references `users`.
 * `note_id` references `notes`.
-* index on `[:label, :user_id], unique: true`.  A user cannot have the same label more than once.
-* index on `[:label, :note_id], unique: true`.  A note cannot have the same label more than once.
+* index on `[:name, :user_id], unique: true`.  A user cannot have the same label more than once.
+* index on `[:name, :note_id], unique: true`.  A note cannot have the same label more than once.
 * a `label` belongs to a `user`.
 * a `label` belongs to a `note`.
 
