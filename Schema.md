@@ -45,7 +45,7 @@
 |  column name  | data type | details               |
 |---------------|-----------|-----------------------|
 | `id`          | integer   | not null, primary key |
-| `label`       | string    | not null              |
+| `name`        | string    | not null              |
 | `user_id`     | integer   | not null, foreign key |
 | `note_id`     | integer   | not null, foreign key |
 
